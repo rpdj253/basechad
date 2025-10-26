@@ -1,2 +1,7 @@
 # basechad
 basechad
+mkdir base-token
+cd base-token
+npm init -y
+npm install hardhat
+npx hardhat
